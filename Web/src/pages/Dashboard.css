@@ -1,0 +1,288 @@
+/* Add these styles to your existing Dashboard.css */
+
+.distribution-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.distribution-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.distribution-bar {
+  flex: 1;
+  height: 8px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.distribution-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 150px;
+}
+
+.type-name {
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.type-count, .type-percentage {
+  font-size: 12px;
+  color: #666;
+}
+
+.status-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.status-indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.status-indicator.operational {
+  background: #00C49F;
+}
+
+.status-indicator.warning {
+  background: #FFBB28;
+}
+
+.status-indicator.error {
+  background: #ff6b6b;
+}
+
+.status-info {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-name {
+  color: #2c3e50;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.status-value {
+  color: #7f8c8d;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.demographics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.demographic-section h4 {
+  color: #2c3e50;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.demographic-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.demographic-label {
+  font-size: 12px;
+  color: #666;
+  min-width: 60px;
+}
+
+.demographic-bar-container {
+  flex: 1;
+  height: 6px;
+  background: #f0f0f0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.demographic-bar {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.demographic-count {
+  font-size: 12px;
+  font-weight: 600;
+  color: #2c3e50;
+  min-width: 30px;
+  text-align: right;
+}
+
+.metrics-section {
+  margin-top: 40px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.metric-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f0f0f0;
+}
+
+.metric-card h4 {
+  color: #2c3e50;
+  margin-bottom: 16px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.trend-chart {
+  display: flex;
+  align-items: end;
+  gap: 8px;
+  height: 120px;
+  padding: 10px 0;
+}
+
+.trend-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+}
+
+.trend-fill {
+  width: 20px;
+  background: linear-gradient(to top, #667eea, #764ba2);
+  border-radius: 4px 4px 0 0;
+  transition: height 0.3s ease;
+  min-height: 4px;
+}
+
+.trend-label {
+  font-size: 11px;
+  color: #666;
+}
+
+.trend-value {
+  font-size: 11px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.district-list, .reports-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.district-item, .report-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.district-item:last-child, .report-item:last-child {
+  border-bottom: none;
+}
+
+.district-name {
+  font-size: 13px;
+  color: #2c3e50;
+}
+
+.district-count {
+  font-size: 13px;
+  font-weight: 600;
+  color: #667eea;
+}
+
+.report-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.report-info strong {
+  font-size: 13px;
+  color: #2c3e50;
+}
+
+.report-type {
+  font-size: 11px;
+  color: #666;
+  text-transform: capitalize;
+}
+
+.report-status {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .demographics-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .distribution-info {
+    min-width: 120px;
+  }
+  
+  .trend-chart {
+    height: 100px;
+  }
+}
+
+/* Animation for loading states */
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+.loading {
+  animation: pulse 2s infinite;
+}
